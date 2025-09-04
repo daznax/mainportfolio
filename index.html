@@ -1,36 +1,223 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Matthew Gierl</title>
-    <link rel="stylesheet" href="./style.css">
-</head>
-<body>
-    <div class="banner">
-        <a href="./resume.html"><button class="quickNav" id="Resume">My Resume</button></a>
-        <a href="./projects.html"><button class="quickNav" id="Projects">My Projects</button></a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Matthew D. Gierl</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <style>
+      #linkedinphoto {
+        height: 500px;
+        width: auto;
+        border-radius: 50%;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- navbar content -->
+    <nav
+      class="navbar navbar-expand-lg bg-body-tertiary rounded"
+      aria-label="Thirteenth navbar example"
+    >
+      <div class="container-fluid">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarsExample11"
+          aria-controls="navbarsExample11"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse d-lg-flex" id="navbarsExample11">
+          <a class="navbar-brand col-lg-3 me-0 disabled">Matthew D. Gierl</a>
+          <ul class="navbar-nav col-lg-6 justify-content-lg-center">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="./index.html"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./resume.html">Resume</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./projects.html">Portfolio</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+                >Socials</a
+              >
+              <ul class="dropdown-menu">
+                <!-- LinkedIn -->
+                <li>
+                  <a
+                    class="dropdown-item"
+                    href="https://www.linkedin.com/in/matthew-gierl/"
+                    ><svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="16"
+                      height="16"
+                      fill="currentColor"
+                      class="bi bi-linkedin"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"
+                      />
+                    </svg>
+                    LinkedIn</a
+                  >
+                </li>
+                <!-- GitHub -->
+                <li>
+                  <a class="dropdown-item" href="https://github.com/daznax"
+                    ><svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="16"
+                      height="16"
+                      fill="currentColor"
+                      class="bi bi-github"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"
+                      />
+                    </svg>
+                    GitHub</a
+                  >
+                </li>
+              </ul>
+            </li>
+          </ul>
+          <div class="d-lg-flex col-lg-3 justify-content-lg-end">
+            <button class="btn btn-primary">Contact Me!</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- main content -->
+
+    <div class="container col-xxl-8 px-4 py-5">
+      <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+        <div class="col-10 col-sm-8 col-lg-6">
+          <img
+            src="./assets/images/linkedinphoto.jpg"
+            id="linkedinphoto"
+            class="d-block mx-lg-auto img-fluid"
+            alt="Bootstrap Themes"
+            width="700"
+            height="500"
+            loading="lazy"
+          />
+        </div>
+        <div class="col-lg-6">
+          <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">
+            Dedicated to patients, purpose, and progress.
+          </h1>
+          <p class="lead">
+            I’m Matt Gierl, a Technical Services Engineer with experience
+            spanning military service, social work, and psychological research.
+            I’ve supported soldiers, assisted people in crisis, and contributed
+            to global mental health initiatives. Today, I’m proud to help
+            advance healthcare and community well-being through my work at Epic.
+          </p>
+          <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+            <button type="button" class="btn btn-primary btn-lg px-4 me-md-2">
+              <a
+                class="dropdown-item"
+                href="https://www.linkedin.com/in/matthew-gierl/"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  fill="currentColor"
+                  class="bi bi-linkedin"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"
+                  />
+                </svg>
+                LinkedIn</a
+              >
+            </button>
+            <button type="button" class="btn btn-outline-secondary btn-lg px-4">
+              <a class="dropdown-item" href="https://github.com/daznax"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  fill="currentColor"
+                  class="bi bi-github"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"
+                  />
+                </svg>
+                GitHub</a
+              >
+            </button>
+          </div>
+        </div>
+      </div>
     </div>
-    <h1 style="text-align: center;">Hello World! My name is Matthew Gierl.</h1>
-    <div class="mainPage">
-        <p class="mainPage">I am a Technical Services Engineer at Epic. Welcome to my personal website! I was born and raised in Kenosha, Wisconsin, but knew that I wanted to make an impact on the world around me by being part of something bigger than myself. Below are a few things I've done to accomplish that:
-            <ol>
-                <li>I joined the Wisconsin Army National Guard during my first semester of college in 2017. I deployed to the Middle East soon after, 
-                    and found myself part of a mission that aimed to protect the citizens of war-torn nations as well as build relationships with foreign partners. 
-                    Throughout my 6-year military career, I was able to meaningfully contribute to both my organization and others by educating soldiers on Equal Opportunity 
-                    and Substance Abuse.</li>
-                <li>I interned as a social worker working to assist adults who were experiencing crises. 
-                    I learned that there are many people in this world who feel that they have no place to turn, which can lead them to even more destructive paths. 
-                    I was able to assist individuals and families with getting to the resources that they needed, as well as acted as a resource when necessary.</li>
-                <li>I conducted research in the field of psychology during my undergraduate studies, focusing on global wellness matters. 
-                    Specifically, I designed and conducted a study that provided mental health organizations in Rwanda with new ways to target symptoms of posttraumatic stress disorder. </li>
-                <li>I began working at Epic because we have a focus on increasing the quality of healthcare.
-                    It is incredibly fulfilling to know that the work I do can have a direct impact on the quality of life of someone who needs healthcare services. 
-                    We also make a profound impact on the Madison, Wisconsin community by conducting food drives and assisting research facilities with blazing new trails in healthcare solutions.</li>
-            </ol>
-        </p>
-        <p class="mainPage">Thank you for visiting my website! I plan to use this website as a main hub to link out to <a href="./resume.html">my resume</a>, <a href="./projects.html">coding projects</a>, and other professional endeavors.</p>
+
+    <!-- footer content -->
+    <div id="footer" class="container">
+      <footer
+        class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top"
+      >
+        <p class="col-md-4 mb-0 text-body-secondary">Matthew D. Gierl</p>
+        <a
+          href="/"
+          class="col-md-4 d-flex align-items-center justify-content-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none"
+          aria-label="Bootstrap"
+        >
+          <svg class="bi me-2" width="40" height="32" aria-hidden="true">
+            <use xlink:href="#bootstrap"></use>
+          </svg>
+        </a>
+        <ul class="nav col-md-4 justify-content-end">
+          <li class="nav-item">
+            <a href="./index.html" class="nav-link px-2 text-body-secondary"
+              >Home</a
+            >
+          </li>
+          <li class="nav-item">
+            <a href="./resume.html" class="nav-link px-2 text-body-secondary"
+              >Resume</a
+            >
+          </li>
+          <li class="nav-item">
+            <a href="./projects.html" class="nav-link px-2 text-body-secondary"
+              >Portfolio</a
+            >
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link px-2 text-body-secondary">Contact</a>
+          </li>
+        </ul>
+      </footer>
     </div>
-    <footer class="mainPage">Feel free to contact me via the methods listed on my resume.</footer>
-</body>
+
+    <!-- scripts for bootstrap -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
 </html>

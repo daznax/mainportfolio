@@ -1,0 +1,116 @@
+Text file of all the content for the website
+
+///Index.html page:///
+
+I am a Technical Services Engineer at Epic. Welcome to my personal website! I was born and raised in Kenosha, Wisconsin, but knew that I wanted to make an impact on the world around me by being part of something bigger than myself. Below are a few things I've done to accomplish that:
+
+I joined the Wisconsin Army National Guard during my first semester of college in 2017. I deployed to the Middle East soon after, 
+and found myself part of a mission that aimed to protect the citizens of war-torn nations as well as build relationships with foreign partners. 
+Throughout my 6-year military career, I was able to meaningfully contribute to both my organization and others by educating soldiers on Equal Opportunity 
+and Substance Abuse.
+
+I interned as a social worker working to assist adults who were experiencing crises. 
+I learned that there are many people in this world who feel that they have no place to turn, which can lead them to even more destructive paths. 
+I was able to assist individuals and families with getting to the resources that they needed, as well as acted as a resource when necessary.
+
+I conducted research in the field of psychology during my undergraduate studies, focusing on global wellness matters. 
+Specifically, I designed and conducted a study that provided mental health organizations in Rwanda with new ways to target symptoms of posttraumatic stress disorder. 
+
+I began working at Epic because we have a focus on increasing the quality of healthcare.
+It is incredibly fulfilling to know that the work I do can have a direct impact on the quality of life of someone who needs healthcare services. 
+We also make a profound impact on the Madison, Wisconsin community by conducting food drives and assisting research facilities with blazing new trails in healthcare solutions.
+
+Thank you for visiting my website! I plan to use this website as a main hub to link out to <a href="./resume.html">my resume</a>, <a href="./projects.html">coding projects</a>, and other professional endeavors.
+
+Feel free to contact me via the methods listed on my resume.
+
+///Resume.html page:///
+
+Matthew D. Gierl
+(262)-287-4014 | matthew.d.gierl@gmail.com | www.linkedin.com/in/matthew-gierl/
+
+Professional Experience
+Epic, Verona, WI, August, 2023 – Present
+Generative AI Product Lead, July, 2024 – Present
+Leads 3-person workgroup, facilitating weekly office hours and coordinating team-wide outreach
+Demos Generative AI features to customer directors and executives, driving awareness of advanced capabilities available with AI.
+Leverages knowledge of customer workflows to ensure features in the development pipeline meet operational and regulatory guidelines
+Designs internal and customer-facing documentation to streamline implementation of features
+Technical Solutions Engineer, August, 2023 – Present
+Authored 90 comprehensive Quality Assurance Notes (QANs) to document software bugs and customer enhancement requests, ensuring clear communication between support, development, and product teams
+Authored 15 back-end development logs totaling 400 lines of code to enhance system automation and streamline issue troubleshooting for customer IT teams
+Collaborates with staff at all levels within 3 health plan organizations to assist them in reaching organizational goals using Tapestry’s full suite of applications
+Exceeds expectations for customer support Key Performance Indicators
+Directed project management activities to ensure customer success on a major initiative to meet CMS regulatory requirements and achieve project milestones on schedule
+Drafts and publishes documentation to aid clients in understanding novel functionality
+Trains and mentors new TSEs, providing comprehensive support and guidance in application knowledge, technical expertise, task management, and customer communication.
+Certified in full suite of Tapestry applications
+Certified in Chronicles, SQL, Clarity & Caboodle Data Models, and the Access Application Data Model
+
+Wisconsin Army National Guard, Hartford, WI – Sergeant 
+October, 2017 – October, 2023
+Rated top 5% among peers for three consecutive years
+Managed and mentored a team of 1 direct report, driving professional development through personalized coaching, performance feedback, and career growth planning
+Utilized leadership skills for maintaining, operating, and training new soldiers on approximately $5.1 million of sensitive equipment 
+Developed, implemented, and facilitated training on classified communications systems, the Army’s Equal Opportunity Policy, and other topics key to organizational success
+Partnered with senior leadership to analyze survey data, ensuring that annual diversity training for 50 soldiers addressed the most relevant topics
+
+University of Wisconsin - Parkside, Kenosha, WI – Student Researcher
+September, 2022 – August, 2023
+Presented novel research to peers at several conferences throughout the state of Wisconsin
+Designed and conducted secondary data analysis in order to investigate feelings of revenge as a mediator between exposure to genocide events and traumatic stress in post-genocide Rwanda
+Drafted a proposal with intent to validate a measure of subjective well-being for use in diverse populations
+Conducted literature review to investigate trauma in post-genocide Rwanda, focusing on measures of traumatic stress and survivor attitudes
+
+Skills
+Proficient in Microsoft Office | MUMPS Programming | SQL | Project Management | Tapestry 
+
+Education
+University of Wisconsin Parkside – Bachelor of Science, Psychology
+Class of 2023 | Magna Cum Laude | Minor: Criminal Justice | Certificate: Mental Health Skills	
+
+
+Honors
+Academic Achievement Award, May 2022, May 2023
+Professor nominated award given to students with distinguished achievement in research and/or service with a cumulative GPA of 3.5 and above
+Army Commendation Medal, April 2019
+Awarded for dedication to duty, selfless service, and outstanding professionalism which lead to continued mission success in combat environments throughout the Middle East
+
+Community Involvement
+Youth Group Leader, Fall 2023-Present
+Assists with the religious education of 50 Middle School students, coordinating with 3 other leaders to facilitate small group discussion and conduct education talks about varying religious topics
+Global Community Wellness Lab Volunteer, Summer 2023-Present
+Assists as needed with psychology research, including proofreading academic papers, conducting literature reviews, and other ad-hoc tasks
+
+///Projects.html page:///
+
+Welcome to my projects page! Below are some projects that I've worked on, including links to the GitHub repositories:
+
+Project Name
+Description
+GitHub
+
+Road Trip Games
+My  wife's family has a host of games that they play in the car on long road trips. I thought it would be fun to have some of them available in the car so that we could play and track our progress. I'm still figuring out the best way to get this one done and want to see if I can do it in React later on.
+
+Global Poker Session Logger
+A web application for logging and analyzing online poker sessions, built with JavaScript and HTML buttons since Global Poker doesn't allow that tracking to be done automatically.
+
+Simple Card Counter
+A simple card counting application built with JavaScript and basic HTML buttons. Created this for fun when a buddy of mine asked if it was possible.
+
+GitHub Icon svg
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-github" viewBox="0 0 16 16">
+  <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/>
+</svg>
+
+LinkedIn Icon svg
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16">
+  <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/>
+</svg>
+
+External Link svg
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-box-arrow-up-right" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5"/>
+  <path fill-rule="evenodd" d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z"/>
+</svg>
